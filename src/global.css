@@ -1,0 +1,140 @@
+/* ==========================================
+   BR30 Web Services
+   Premium PG Global Styles
+========================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --bg: #02070d;
+  --surface: #07111c;
+  --surface-2: #0b1f2d;
+
+  --primary: #00d9ff;
+  --secondary: #ff1744;
+
+  --black: #000000;
+
+  --card: #08131f;
+  --card-soft: #0d2535;
+
+  --text: #ffffff;
+  --muted: #c6d7e4;
+
+  --border: rgba(0, 217, 255, 0.2);
+
+  --container: 1280px;
+
+  --shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
+
+  --transition: 0.35s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+input,
+textarea,
+select {
+  user-select: text;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+section {
+  position: relative;
+}
+
+.container {
+  width: min(92%, var(--container));
+  margin-inline: auto;
+}
+
+::selection {
+  background: #00d9ff;
+  color: #000000;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #02070d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00d9ff, #ff1744);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #38e8ff, #ff4568);
+}
